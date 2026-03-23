@@ -67,7 +67,7 @@ public function findOne(int $id) : ?Post {   //Post OU null
         if (!$data) {
             return null;
         }
-          $categoryManager = new CategoryManager();
+        $categoryManager = new CategoryManager();
         $userManager = new UserManager();
          $user = $userManager->findOne($data["author"]);
          
